@@ -1,0 +1,19 @@
+{
+  "name": "dni-bot",
+  "version": "1.0.0",
+  "description": "Bot de Discord para sistema de DNI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "clean": "node clean-commands.js",
+    "reset": "node clean-commands.js && npm start"
+  },
+  "dependencies": {
+    "canvas": "^3.2.1",
+    "discord.js": "^14.14.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
